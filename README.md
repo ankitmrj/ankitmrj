@@ -25,7 +25,7 @@
 
 - 🎓 I am in my Final Year of BTech in Computer Science and Engineering from Madan Mohan Malaviya University of Technology, Gorakhpur
   
-- 🔭 I'm currently working as an Associate Software Engineer Intern at Accenture
+- 🔭 I worked as an Associate Software Engineer Intern at Accenture.
   
 - 👯 I’m looking to collaborate with - Open Source Projects
   
